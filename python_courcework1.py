@@ -168,7 +168,7 @@ def removeItem():
     key = input("Enter product name to remove: ").strip().lower()
 
     if key in inventory:
-        removed = inventory.pop(key)
+        removed = inventory.pop(key)#delete by pop()
         print(f"Item '{removed.name}' removed successfully!")
     else:
         print("Item not found.")
@@ -178,7 +178,7 @@ while selectedOption != 5:
     printMenu(mainMenu)
 
     try:
-        selectedOption = int(input("Select option (1–5): "))
+        selectedOption = int(input("Select option (1–5): "))#range
     except ValueError:
         print("Please enter a number!")
         continue
